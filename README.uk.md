@@ -2,6 +2,8 @@
 
 *English version: [README.md](README.md)*
 
+[![DOI](https://zenodo.org/badge/github/1517906223.svg)](https://doi.org/10.5281/zenodo.25788422)
+
 ## Загальний опис
 
 Репозиторій містить дані й розрахунки (первинні статистичні файли, книги Excel із живими формулами, таблиці CSV і рисунок) до статті:

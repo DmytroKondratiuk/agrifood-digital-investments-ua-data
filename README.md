@@ -2,6 +2,8 @@
 
 *Українська версія: [README.uk.md](README.uk.md)*
 
+[![DOI](https://zenodo.org/badge/github/1517906223.svg)](https://doi.org/10.5281/zenodo.25788422)
+
 ## Overview
 
 This repository contains the data and calculations (primary statistical files, Excel workbooks with live formulas, CSV tables and the figure) for the article:
