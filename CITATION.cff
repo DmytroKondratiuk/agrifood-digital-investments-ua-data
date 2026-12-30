@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this replication package or dataset, please cite it using the metadata below."
+title: "Investment in Digital Assets of Ukrainian Agriculture in Wartime: Replication Package"
+type: dataset
+authors:
+  - family-names: Kondratiuk
+    given-names: Dmytro
+    orcid: "https://orcid.org/0009-0004-7220-3568"
+    affiliation: "Polissia National University, Zhytomyr, Ukraine"
+    email: k-d-m@ukr.net
+version: "1.0.0"
+date-released: "2026-12-30"
+license: CC-BY-4.0
+repository-code: "https://github.com/DmytroKondratiuk/agrifood-digital-investments-ua-data"
+# Zenodo: https://doi.org/10.5281/zenodo.XXXXXXXX
+# doi: "10.5281/zenodo.XXXXXXXX"   # concept DOI (all versions)
+abstract: >-
+  Open replication package (primary statistical files of the State Statistics
+  Service of Ukraine and the World Bank, English and Ukrainian Excel workbooks
+  with live formulas, CSV tables and the figure) for the article "Investment in
+  Digital Assets of Ukrainian Agriculture in Wartime". Covers real capital
+  investment in 2019-2025 (2021 prices), the share of software and databases by
+  industry, software investment per UAH 1,000 of machinery and per active
+  enterprise. Includes instructions for obtaining the data from the sources.
+keywords:
+  - capital investment
+  - software and databases
+  - intangible assets
+  - agricultural digitalisation
+  - Ukraine
+  - replication package

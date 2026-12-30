@@ -1,0 +1,106 @@
+[
+  {
+    "file": "ukrstat_CAPINV_NACE_A.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_CAPITAL_INVESTMENTS_A%28~%29",
+    "downloaded": "2026-10-10",
+    "size_bytes": 530974,
+    "sha256": "6663cd759da7b7998aeb15cf0361ebbb90393daa89e53a1625e80d7bdb1e926e",
+    "note": "SSSU SDMX 3.0 DF_CAPITAL_INVESTMENTS_A(3.0.1), Section A (Agriculture, forestry and fishing)"
+  },
+  {
+    "file": "ukrstat_CAPINV_NACE_01.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_CAPITAL_INVESTMENTS_A%28~%29",
+    "downloaded": "2026-10-10",
+    "size_bytes": 538375,
+    "sha256": "a0e3860401272e5e23997ee2089267392a0305ecbb6d353f05c25ba665f2c25e",
+    "note": "SSSU SDMX 3.0 DF_CAPITAL_INVESTMENTS_A(3.0.1), NACE 01 (Crop and animal production)"
+  },
+  {
+    "file": "ukrstat_CAPINV_NACE_10.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_CAPITAL_INVESTMENTS_A%28~%29",
+    "downloaded": "2026-10-10",
+    "size_bytes": 269901,
+    "sha256": "add0473b80f99453cce219e180c23dd92dbc4234baeef0a79f9c771aebf57704",
+    "note": "SSSU SDMX 3.0 DF_CAPITAL_INVESTMENTS_A(3.0.1), NACE 10 (Manufacture of food products)"
+  },
+  {
+    "file": "ukrstat_CAPINV_NACE_11.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_CAPITAL_INVESTMENTS_A%28~%29",
+    "downloaded": "2026-10-10",
+    "size_bytes": 277039,
+    "sha256": "b1c792e6bc39a53a02b0005b3a1238fa34d88b5da8292019c5ff0fe813451181",
+    "note": "SSSU SDMX 3.0 DF_CAPITAL_INVESTMENTS_A(3.0.1), NACE 11 (Manufacture of beverages)"
+  },
+  {
+    "file": "ukrstat_CAPINV_NACE_C.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_CAPITAL_INVESTMENTS_A%28~%29",
+    "downloaded": "2026-12-13",
+    "size_bytes": 176001,
+    "sha256": "1b3d43b1e562b682b4915fc4c9d25c6b0a4f0bf6581402b66507e99d8c001e72",
+    "note": "SSSU SDMX 3.0 DF_CAPITAL_INVESTMENTS_A(3.0.1), Section C (Manufacturing)"
+  },
+  {
+    "file": "ukrstat_CAPINV_NACE_T.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_CAPITAL_INVESTMENTS_A%28~%29",
+    "downloaded": "2026-12-13",
+    "size_bytes": 1102292,
+    "sha256": "53173cadb744f895a066e1a7220f21722fac0e31b59ca3a6e08e447b9a737408",
+    "note": "SSSU SDMX 3.0 DF_CAPITAL_INVESTMENTS_A(3.0.1), Economy as a whole (_T)"
+  },
+  {
+    "file": "ukrstat_EP_25_NACE_01.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_ECONOMY_STRUCTURAL_CHANGES_ENTERPRISE%28~%29",
+    "downloaded": "2026-10-10",
+    "size_bytes": 1236010,
+    "sha256": "6bfec4e7d30c1ec920c0cf7bd8b6e22a51123b0535e343e4ae4746800226ceb9",
+    "note": "SSSU SDMX 3.0 DF_ECONOMY_STRUCTURAL_CHANGES_ENTERPRISE(13.0.0), EP_25 active enterprises, NACE 01"
+  },
+  {
+    "file": "ukrstat_EP_25_NACE_A.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_ECONOMY_STRUCTURAL_CHANGES_ENTERPRISE%28~%29",
+    "downloaded": "2026-10-10",
+    "size_bytes": 1235792,
+    "sha256": "2c46d77a44b0e35d1ac8457c6111393643f6a94619a2a5cfc12ccb110762c8d7",
+    "note": "SSSU SDMX 3.0 DF_ECONOMY_STRUCTURAL_CHANGES_ENTERPRISE(13.0.0), EP_25 active enterprises, Section A"
+  },
+  {
+    "file": "ukrstat_EP_25_NACE_10.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_ECONOMY_STRUCTURAL_CHANGES_ENTERPRISE%28~%29",
+    "downloaded": "2026-12-13",
+    "size_bytes": 473574,
+    "sha256": "9863a509002490a03bc42417f7f2dad38c9c0459c64d76cb9023c040ca8a7411",
+    "note": "SSSU SDMX 3.0 DF_ECONOMY_STRUCTURAL_CHANGES_ENTERPRISE(13.0.0), EP_25 active enterprises, NACE 10"
+  },
+  {
+    "file": "ukrstat_EP_25_NACE_11.csv",
+    "url": "https://stat.gov.ua/uk/explorer?urn=SSSU%3ADF_ECONOMY_STRUCTURAL_CHANGES_ENTERPRISE%28~%29",
+    "downloaded": "2026-12-13",
+    "size_bytes": 473505,
+    "sha256": "1bbd2da3cbc7cf7357431a37d19db05615a67855834ea7b085ed9c8d52de491d",
+    "note": "SSSU SDMX 3.0 DF_ECONOMY_STRUCTURAL_CHANGES_ENTERPRISE(13.0.0), EP_25 active enterprises, NACE 11"
+  },
+  {
+    "file": "wb_NE.GDI.FTOT.CN.json",
+    "url": "https://api.worldbank.org/v2/country/UKR/indicator/NE.GDI.FTOT.CN?format=json",
+    "downloaded": "2026-12-13",
+    "size_bytes": 2613,
+    "sha256": "c77ef496482a4bb71a6fc48afef186866e6c97f98035e5ab7e9142b79137ac39",
+    "note": "World Bank WDI (update 2026-11-11): Gross fixed capital formation, Ukraine (current LCU)"
+  },
+  {
+    "file": "wb_NE.GDI.FTOT.KN.json",
+    "url": "https://api.worldbank.org/v2/country/UKR/indicator/NE.GDI.FTOT.KN?format=json",
+    "downloaded": "2026-12-13",
+    "size_bytes": 2629,
+    "sha256": "fd5244186b731e1382f867177880fa850cbec7a36394bd937d70759c4f7772ba",
+    "note": "World Bank WDI (update 2026-11-11): Gross fixed capital formation, Ukraine (constant LCU)"
+  },
+  {
+    "file": "wb_FP.CPI.TOTL.json",
+    "url": "https://api.worldbank.org/v2/country/UKR/indicator/FP.CPI.TOTL?format=json",
+    "downloaded": "2026-12-13",
+    "size_bytes": 2511,
+    "sha256": "944ae6148892264d9c6844afddf254a5ad30be182463f7f559fdba38419f20d7",
+    "note": "World Bank WDI (update 2026-11-11): Consumer price index, Ukraine (2010 = 100)"
+  }
+]
