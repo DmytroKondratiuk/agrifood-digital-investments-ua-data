@@ -12,8 +12,8 @@ version: "1.0.0"
 date-released: "2026-12-30"
 license: CC-BY-4.0
 repository-code: "https://github.com/DmytroKondratiuk/agrifood-digital-investments-ua-data"
-# Zenodo: https://doi.org/10.5281/zenodo.XXXXXXXX
-# doi: "10.5281/zenodo.XXXXXXXX"   # concept DOI (all versions)
+# Zenodo: https://doi.org/10.5281/zenodo.25788422
+doi: "10.5281/zenodo.25788422"   # concept DOI (all versions)
 abstract: >-
   Open replication package (primary statistical files of the State Statistics
   Service of Ukraine and the World Bank, English and Ukrainian Excel workbooks
